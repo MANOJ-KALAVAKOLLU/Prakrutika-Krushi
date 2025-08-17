@@ -1,0 +1,50 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    color:rgb(103, 255, 148);
+    position: sticky;
+    top: 0px;
+    right: 0;
+    left: 0;
+    background-color: white;
+    border-radius: 10px;
+}
+img{
+    height: 50px;
+    width: 50px;
+}
+h1{
+    font-size:20px;
+    display: flex;
+    flex-direction: column;
+}
+span{
+    color: gold;
+}
+nav{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    /* grid-auto-rows: 23px;
+    gap: 10px; */
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+button{
+    border: none;
+    color: black;
+    background-color: rgb(99, 120, 106);
+    font-size:xx-small;
+    border-radius: 1px;
+    padding: 5px;
+    margin: 5px;
+}
+button:active{
+    color: darkgreen;
+}
+/* 
+.active{
+    background: #ccdfdd;
+    border-radius: 50%;
+} */

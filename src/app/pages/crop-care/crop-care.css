@@ -1,0 +1,45 @@
+h2{
+    text-align: center;
+}
+.box>button{
+    font-size: xx-large;
+}
+.box{
+    display: flex;
+    justify-content: center;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin: 10px 50px;
+    position: sticky;
+    bottom:15%;
+    left: 5%;
+}
+.box>textarea{
+    padding: 5px;
+}
+.box> textarea:focus{
+    outline: none;
+}
+.msg>h4{
+    color: rgb(151, 168, 0);
+    right: 0;
+    /* padding:10% 10% 0px 0px; */
+    z-index: 1;
+    margin:10% 1% 0% 74%;
+}
+.msg>p{
+    color: darkgreen;
+    /* margin: 35% 0% 0px 0%; */
+    /* padding: 20% 10% 10% 0; */
+    z-index: 1;
+}
+.load{
+    position: fixed;
+    bottom: 25%;
+    left:40%;
+}
+.head{
+    position: absolute;
+    bottom: 75%;
+    left:25%;
+}

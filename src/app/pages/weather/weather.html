@@ -1,0 +1,22 @@
+<div class="main">
+    <input type="text" placeholder="Enter a place" [(ngModel)]="city">
+    <button (click)="get()">click</button>
+    @if(d){
+    <div class="sub">
+        <h3>{{name}}</h3>
+        <h2>{{weather[0].description}}</h2>
+        <div class="s">
+            <p>Latitude : {{coord.lat}}</p>
+            <p>Longitude : {{coord.lon}}</p>
+            <p>Temperature : {{main.temp}}</p>
+            <p>Feels Like : {{main.feels_like}}</p>
+            <p>Min Temp : {{main.temp_min}}</p>
+            <p>Max Temp : {{main.temp_max}}</p>
+            <p>Sunrise : {{sys.sunrise}}</p>
+            <p>Sunset : {{sys.sunset}}</p>
+            <p>Wind Speed : {{wind.speed}}</p>
+            <p>Humidity : {{main.humidity}}</p>
+        </div>
+    </div>
+    }
+</div>

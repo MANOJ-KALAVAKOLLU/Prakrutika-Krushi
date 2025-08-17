@@ -1,0 +1,20 @@
+<div class="whole">
+    <main>
+        <h2 class="head">LET'S CLARIFY</h2>
+        @if(loading){
+            <h2 class="load">Loading...</h2>
+        }
+        @else{
+            <div class="msg">
+                @for(c of conversion;track c){
+                    <h4>{{c.user}}</h4>
+                    <p [innerHTML]="c.ai | chatText"></p>
+                }
+            </div>
+        }
+    </main>
+    <div class="box">
+        <textarea placeholder="Ask Doubt" [(ngModel)]="inp"></textarea>
+        <button (click)="ask()">👍</button>
+    </div>
+</div>
